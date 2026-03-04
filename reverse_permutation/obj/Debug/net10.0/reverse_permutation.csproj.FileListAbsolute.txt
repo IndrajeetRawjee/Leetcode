@@ -1,0 +1,14 @@
+C:\Users\Indrajeet\Projects\DSA\reverse_permutation\bin\Debug\net10.0\reverse_permutation.exe
+C:\Users\Indrajeet\Projects\DSA\reverse_permutation\bin\Debug\net10.0\reverse_permutation.deps.json
+C:\Users\Indrajeet\Projects\DSA\reverse_permutation\bin\Debug\net10.0\reverse_permutation.runtimeconfig.json
+C:\Users\Indrajeet\Projects\DSA\reverse_permutation\bin\Debug\net10.0\reverse_permutation.dll
+C:\Users\Indrajeet\Projects\DSA\reverse_permutation\bin\Debug\net10.0\reverse_permutation.pdb
+C:\Users\Indrajeet\Projects\DSA\reverse_permutation\obj\Debug\net10.0\reverse_permutation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Indrajeet\Projects\DSA\reverse_permutation\obj\Debug\net10.0\reverse_permutation.AssemblyInfoInputs.cache
+C:\Users\Indrajeet\Projects\DSA\reverse_permutation\obj\Debug\net10.0\reverse_permutation.AssemblyInfo.cs
+C:\Users\Indrajeet\Projects\DSA\reverse_permutation\obj\Debug\net10.0\reverse_permutation.csproj.CoreCompileInputs.cache
+C:\Users\Indrajeet\Projects\DSA\reverse_permutation\obj\Debug\net10.0\reverse_permutation.dll
+C:\Users\Indrajeet\Projects\DSA\reverse_permutation\obj\Debug\net10.0\refint\reverse_permutation.dll
+C:\Users\Indrajeet\Projects\DSA\reverse_permutation\obj\Debug\net10.0\reverse_permutation.pdb
+C:\Users\Indrajeet\Projects\DSA\reverse_permutation\obj\Debug\net10.0\reverse_permutation.genruntimeconfig.cache
+C:\Users\Indrajeet\Projects\DSA\reverse_permutation\obj\Debug\net10.0\ref\reverse_permutation.dll

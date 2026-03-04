@@ -1,0 +1,14 @@
+C:\Users\Indrajeet\Projects\DSA\watermelon\watermelon\bin\Debug\net10.0\watermelon.exe
+C:\Users\Indrajeet\Projects\DSA\watermelon\watermelon\bin\Debug\net10.0\watermelon.deps.json
+C:\Users\Indrajeet\Projects\DSA\watermelon\watermelon\bin\Debug\net10.0\watermelon.runtimeconfig.json
+C:\Users\Indrajeet\Projects\DSA\watermelon\watermelon\bin\Debug\net10.0\watermelon.dll
+C:\Users\Indrajeet\Projects\DSA\watermelon\watermelon\bin\Debug\net10.0\watermelon.pdb
+C:\Users\Indrajeet\Projects\DSA\watermelon\watermelon\obj\Debug\net10.0\watermelon.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Indrajeet\Projects\DSA\watermelon\watermelon\obj\Debug\net10.0\watermelon.AssemblyInfoInputs.cache
+C:\Users\Indrajeet\Projects\DSA\watermelon\watermelon\obj\Debug\net10.0\watermelon.AssemblyInfo.cs
+C:\Users\Indrajeet\Projects\DSA\watermelon\watermelon\obj\Debug\net10.0\watermelon.csproj.CoreCompileInputs.cache
+C:\Users\Indrajeet\Projects\DSA\watermelon\watermelon\obj\Debug\net10.0\watermelon.dll
+C:\Users\Indrajeet\Projects\DSA\watermelon\watermelon\obj\Debug\net10.0\refint\watermelon.dll
+C:\Users\Indrajeet\Projects\DSA\watermelon\watermelon\obj\Debug\net10.0\watermelon.pdb
+C:\Users\Indrajeet\Projects\DSA\watermelon\watermelon\obj\Debug\net10.0\watermelon.genruntimeconfig.cache
+C:\Users\Indrajeet\Projects\DSA\watermelon\watermelon\obj\Debug\net10.0\ref\watermelon.dll
